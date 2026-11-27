@@ -4,7 +4,7 @@ Follow a satellite around a Three.js globe. Filter the catalog by category and c
 
 ![Original ORBITAL project cover](docs/portfolio-preview.webp)
 
-[Read the portfolio case study](https://yatharth10-bit.github.io/Yatharth-Portfolio/orbital.html)
+[Read the portfolio case study](https://yatharth-srivastav.github.io/Yatharth-Portfolio/orbital.html)
 
 ### Run the original globe
 
